@@ -1,0 +1,15 @@
+# LaTeX: временные файлы
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+# Python
+__pycache__/
+*.pyc
+# система
+.DS_Store
